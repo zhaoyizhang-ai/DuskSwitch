@@ -1,0 +1,9 @@
+DuskSwitch is a modified distribution of Adaptive Dark Mode for Chrome v1.0.4.
+Copyright (c) 2026 QuantIntellect. The MIT license is included in LICENSE.
+https://github.com/QuantIntellect/adaptive-dark-mode/tree/b768f9e3925291119762955854923f23ac24eab6
+
+The color model, stylesheet and layout engines, image handling, extension icons,
+and portions of the tests come from the upstream project. DuskSwitch changes
+theme detection, startup, settings, site overrides, page hooks and the popup.
+It is independently maintained. Safari is a design reference. No Apple or
+Dark Reader implementation is bundled.

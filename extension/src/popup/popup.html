@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="color-scheme" content="light dark">
+<title>DuskSwitch</title>
+<link rel="stylesheet" href="popup.css">
+<header>
+  <img src="../../icons/icon48.png" width="30" height="30" alt="">
+  <h1>DuskSwitch</h1>
+  <span id="system"></span>
+</header>
+<main>
+  <section>
+    <div id="host"></div>
+    <p role="status" id="status" data-i18n="checking">Checking this page…</p>
+    <div class="seg" id="site" role="group" data-aria="siteLabel" aria-label="This site">
+      <button value="auto" data-i18n="auto">Auto</button><button value="on" data-i18n="force">Force dark</button><button value="off" data-i18n="original">Original</button>
+    </div>
+  </section>
+  <section>
+    <h2 data-i18n="mode">Global mode</h2>
+    <div class="seg" role="group" data-aria="mode" aria-label="Global mode" id="mode">
+      <button value="system" data-i18n="system">System</button><button value="always" data-i18n="always">Always dark</button><button value="off" data-i18n="disabled">Off</button>
+    </div>
+    <h2 data-i18n="depth">Background</h2>
+    <div id="depth" role="group" data-aria="depth" aria-label="Background">
+      <button value="soft" data-i18n="soft">Soft</button><button value="standard" data-i18n="standard">Standard</button><button value="deep" data-i18n="deep">Deep</button><button value="oled" data-i18n="oled">Black</button>
+    </div>
+    <label><span data-i18n="contrast">Higher text contrast</span><input type="checkbox" id="contrast"></label>
+  </section>
+  <details><summary><span data-i18n="sites">Site overrides</span><span id="count"></span></summary><div id="rules"></div></details>
+</main>
+<footer><span data-i18n="shortcut">Toggle this site</span><kbd id="key"></kbd></footer>
+<script src="../shared/settings.js"></script>
+<script src="popup.js"></script>
+</html>

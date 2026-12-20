@@ -1,0 +1,107 @@
+{
+  "name": {
+    "message": "DuskSwitch · 暮色"
+  },
+  "description": {
+    "message": "跟随系统外观，自动适配浅色网页并保留已有的深色主题。可为单个网站强制开启或关闭。"
+  },
+  "toggle": {
+    "message": "切换当前网站的深色适配"
+  },
+  "siteLabel": {
+    "message": "此网站"
+  },
+  "auto": {
+    "message": "自动"
+  },
+  "force": {
+    "message": "强制深色"
+  },
+  "original": {
+    "message": "保持原样"
+  },
+  "mode": {
+    "message": "全局模式"
+  },
+  "system": {
+    "message": "跟随系统"
+  },
+  "always": {
+    "message": "始终深色"
+  },
+  "disabled": {
+    "message": "全部关闭"
+  },
+  "depth": {
+    "message": "背景深浅"
+  },
+  "soft": {
+    "message": "柔和"
+  },
+  "standard": {
+    "message": "标准"
+  },
+  "deep": {
+    "message": "深灰"
+  },
+  "oled": {
+    "message": "纯黑"
+  },
+  "contrast": {
+    "message": "提高文字对比度"
+  },
+  "sites": {
+    "message": "网站例外"
+  },
+  "shortcut": {
+    "message": "切换此网站"
+  },
+  "alreadyDark": {
+    "message": "已保留网站原有的深色外观"
+  },
+  "systemLight": {
+    "message": "系统为浅色，已保留网页原色"
+  },
+  "siteOff": {
+    "message": "此网站已停用深色适配"
+  },
+  "skip": {
+    "message": "为保护绘图内容，默认保留原色"
+  },
+  "off": {
+    "message": "深色适配已全部关闭"
+  },
+  "forcedColors": {
+    "message": "正在使用系统的强制颜色"
+  },
+  "checking": {
+    "message": "正在检查页面…"
+  },
+  "forced": {
+    "message": "此网站已强制使用深色"
+  },
+  "active": {
+    "message": "已将浅色页面适配为深色"
+  },
+  "unavailable": {
+    "message": "请刷新网页，浏览器受保护页面除外"
+  },
+  "sysDark": {
+    "message": "系统深色"
+  },
+  "sysLight": {
+    "message": "系统浅色"
+  },
+  "page": {
+    "message": "当前页面"
+  },
+  "unsupported": {
+    "message": "此页面不支持扩展，可调整全局选项"
+  },
+  "noSites": {
+    "message": "选择“强制深色”或“保持原样”后，会在这里记住该网站。"
+  },
+  "remove": {
+    "message": "移除"
+  }
+}

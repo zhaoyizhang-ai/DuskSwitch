@@ -1,0 +1,107 @@
+{
+  "name": {
+    "message": "DuskSwitch"
+  },
+  "description": {
+    "message": "Follow your system appearance, darken bright pages, and keep native dark themes. Override any site from the toolbar."
+  },
+  "toggle": {
+    "message": "Toggle dark adaptation for this site"
+  },
+  "siteLabel": {
+    "message": "This site"
+  },
+  "auto": {
+    "message": "Auto"
+  },
+  "force": {
+    "message": "Force dark"
+  },
+  "original": {
+    "message": "Original"
+  },
+  "mode": {
+    "message": "Global mode"
+  },
+  "system": {
+    "message": "System"
+  },
+  "always": {
+    "message": "Always dark"
+  },
+  "disabled": {
+    "message": "Off"
+  },
+  "depth": {
+    "message": "Background"
+  },
+  "soft": {
+    "message": "Soft"
+  },
+  "standard": {
+    "message": "Standard"
+  },
+  "deep": {
+    "message": "Deep"
+  },
+  "oled": {
+    "message": "Black"
+  },
+  "contrast": {
+    "message": "Higher text contrast"
+  },
+  "sites": {
+    "message": "Site overrides"
+  },
+  "shortcut": {
+    "message": "Toggle this site"
+  },
+  "alreadyDark": {
+    "message": "Using the site’s own dark theme"
+  },
+  "systemLight": {
+    "message": "Your system is in light mode"
+  },
+  "siteOff": {
+    "message": "Using original colors on this site"
+  },
+  "skip": {
+    "message": "Keeping canvas colors intact by default"
+  },
+  "off": {
+    "message": "Dark adaptation is off"
+  },
+  "forcedColors": {
+    "message": "System forced colors are active"
+  },
+  "checking": {
+    "message": "Checking this page…"
+  },
+  "forced": {
+    "message": "Dark mode forced on this site"
+  },
+  "active": {
+    "message": "Adapted this light page"
+  },
+  "unavailable": {
+    "message": "Try reloading. Protected pages are unavailable."
+  },
+  "sysDark": {
+    "message": "System dark"
+  },
+  "sysLight": {
+    "message": "System light"
+  },
+  "page": {
+    "message": "Current page"
+  },
+  "unsupported": {
+    "message": "Only global controls are available here."
+  },
+  "noSites": {
+    "message": "Choose Force dark or Original to save an override."
+  },
+  "remove": {
+    "message": "Remove"
+  }
+}
